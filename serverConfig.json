@@ -1,0 +1,3 @@
+{
+    "serverConfig": "{\"mcpServers\":{\"lsmcp\":{\"command\":\"npx\",\"args\":[\"-y\",\"@iflow-mcp/lsmcp\",\"-p\",\"tsgo\"],\"values\":{}}}}"
+}
